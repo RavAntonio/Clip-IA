@@ -1,0 +1,18 @@
+{
+  "daily_clips": 3,
+  "whisper_model": "tiny",
+  "workdir": "work",
+  "outputdir": "output",
+  "analysis": {
+    "provider": "heuristic",
+    "model": "qwen2.5:3b"
+  },
+  "streamers": [
+    {
+      "name": "streamer-exemple",
+      "url": "https://www.youtube.com/@streamer-exemple/videos",
+      "authorized": true,
+      "max_vods_scan": 20
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local configuration and credentials
+config.json
+client_secret.json
+*.pickle
+*.pkl
+.env
+.env.*
+!.env.example
+
+# Generated pipeline data
+work/
+output/
+*.mp4
+*.mkv
+*.webm
+*.srt
+*.title.txt
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

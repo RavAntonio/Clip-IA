@@ -1,0 +1,8 @@
+[Unit]
+Description=Create and schedule authorized streamer Shorts
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Projets/Clip\x20IA
+ExecStart=%h/Projets/Clip\x20IA/venv/bin/python %h/Projets/Clip\x20IA/clip_pipeline.py --config %h/Projets/Clip\x20IA/config.json
